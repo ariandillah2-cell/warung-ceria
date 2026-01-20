@@ -8,8 +8,8 @@
     <div class="struk-wrapper" id="printArea">
         <div class="center">
             <h3>WARUNG CERIA</h3>
-            <p>Jl. Contoh No. 123</p>
-            <p>Telp: 0812-xxxx-xxxx</p>
+            <p>Jl. Dalanan Bypass No. 21</p>
+            <p>Telp: 0856-0482-7973</p>
         </div>
 
         <hr>
